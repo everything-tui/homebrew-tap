@@ -1,25 +1,25 @@
 class BwTui < Formula
   desc "Terminal UI for Vaultwarden"
   homepage "https://github.com/everything-tui/bw-tui"
-  version "0.2.1"
+  version "0.3.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/everything-tui/bw-tui/releases/download/v0.2.1/bw-tui-aarch64-apple-darwin.tar.xz"
-      sha256 "6cb7ed6b58de139bf7dd66375d07c718b2355189b90142697139e87f46cce0b1"
+      url "https://github.com/everything-tui/bw-tui/releases/download/v0.3.0/bw-tui-aarch64-apple-darwin.tar.xz"
+      sha256 "d6a5cbb59d3cbf2f5d594a5e4790b5d9b99532d2340695876b9352783915f699"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/everything-tui/bw-tui/releases/download/v0.2.1/bw-tui-x86_64-apple-darwin.tar.xz"
-      sha256 "e4e761765a29914b7b82b5a020de43b8eb89bd6ee57528ac90b5b6aacd5d48b3"
+      url "https://github.com/everything-tui/bw-tui/releases/download/v0.3.0/bw-tui-x86_64-apple-darwin.tar.xz"
+      sha256 "b5bc31973a1d62e013cbfb192e5c2ca7fcad8469341b8990c0b828d681f23e45"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/everything-tui/bw-tui/releases/download/v0.2.1/bw-tui-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "707edbe5e43100f234c036a7d3d9371798b5b8bef105bf75cb12a1218f2c2a26"
+      url "https://github.com/everything-tui/bw-tui/releases/download/v0.3.0/bw-tui-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "c4ce86d81e3140a66b84c937baf0f13408afd39bb6fbd7608d57e12e94ede6ea"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/everything-tui/bw-tui/releases/download/v0.2.1/bw-tui-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "d1dafb1867078db1da215e8b20156fb1cd531b3b8747ce37cbb531596e3aedb1"
+      url "https://github.com/everything-tui/bw-tui/releases/download/v0.3.0/bw-tui-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "ba684e4c81220c0f3335b42b1bb66d666a2250356b952ccafd34d3be3dc1ba80"
     end
   end
   license "MIT"
